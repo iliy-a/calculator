@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>calc</title>
+    <link rel="stylesheet" href="./css/main.css" />
+    <link
+      rel="stylesheet"
+      href="./icon/fontawesome-free-5.15.4-web/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="wrapper">
+      <div id="main">
+        <div>
+          <div
+            id="input"
+            style="
+              position: absolute;
+              width: 700px;
+              height: 500px;
+              display: flex;
+              justify-content: center;
+              top: 200px;
+              left: 420px;
+            "
+          >
+            <input type="text" id="box1" />
+            <input type="text" id="box2" />
+          </div>
+          <div id="click">
+            <button id="key"><i class="fas fa-plus"></i></button>
+            <button id="key2"><i class="fas fa-minus"></i></button>
+            <button id="key3"><i class="fas fa-times"></i></button>
+            <button id="key4"><i class="fas fa-divide"></i></button>
+          </div>
+          <div id="answer" style="margin-top: 100px; margin-left: 20px">
+            <div>
+              <p style="font-size: 40px; text-align: center">Answer</p>
+              <h2 style="font-size: 53px; width: 90px; height: 40px"></h2>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/gh/peterhry/CircleType@2.3.1/dist/circletype.min.js"></script>
+
+    <script
+      type="text/javascript"
+      src="https://rawgit.com/subprotocol/verlet-js/master/js/verlet-1.0.0.js"
+    ></script>
+
+    <canvas id="scratch"></canvas>
+
+    <h1>
+      <span id="title1"
+        ><span class="emoji">🎃</span>Happy<span class="emoji">🎃</span></span
+      ><br /><span id="title2">Halloween</span>
+    </h1>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
